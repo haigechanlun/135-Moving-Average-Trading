@@ -13,4 +13,4 @@ venv/
 .coverage
 htmlcov/
 logs/
-config.py
+/config.py
